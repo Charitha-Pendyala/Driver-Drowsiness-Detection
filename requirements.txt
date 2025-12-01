@@ -1,0 +1,6 @@
+streamlit
+opencv-python
+mediapipe
+numpy
+pyttsx3
+pywin32; platform_system=="Windows"
